@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This software is now being maintained on [Codeberg](https://codeberg.org/scip/swaybuild/).
+
 # my personal sway docker builder
 
 # to build
